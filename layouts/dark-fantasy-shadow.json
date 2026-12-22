@@ -1,0 +1,529 @@
+{
+  "id": "root",
+  "cloned_from": {
+    "name": "main",
+    "version": "0.1.21"
+  },
+  "options": {
+    "animate": {
+      "kind": "switch",
+      "label": "Animated scene",
+      "description": "Turn it off for a still picture and less work for the computer.",
+      "default": true
+    },
+    "pane_gaps": {
+      "kind": "choice",
+      "label": "Pane gaps",
+      "description": "Space between split panes.",
+      "default": "4",
+      "choices": [
+        {
+          "value": "off",
+          "label": "Off"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "8",
+          "label": "8"
+        },
+        {
+          "value": "12",
+          "label": "12"
+        }
+      ],
+      "set": {
+        "4": {
+          "sheet": {
+            "background": {
+              "image": "mods/dark-fantasy/backgrounds/shadow-hall.jpg",
+              "fit": "cover"
+            },
+            "corners": null,
+            "gap": 4,
+            "divider": null
+          },
+          "main": {
+            "background": null,
+            "content": {
+              "pane": {
+                "gap": 4,
+                "border": {
+                  "width": 1,
+                  "color": "#725d4170"
+                },
+                "corners": {
+                  "radii": [
+                    3,
+                    3,
+                    3,
+                    3
+                  ],
+                  "outside": "chrome"
+                }
+              }
+            }
+          },
+          "panel": {
+            "background": "background",
+            "corners": {
+              "radii": [
+                3,
+                3,
+                3,
+                3
+              ],
+              "outside": "chrome"
+            },
+            "padding": 0
+          }
+        },
+        "8": {
+          "sheet": {
+            "background": {
+              "image": "mods/dark-fantasy/backgrounds/shadow-hall.jpg",
+              "fit": "cover"
+            },
+            "corners": null,
+            "gap": 8,
+            "divider": null
+          },
+          "main": {
+            "background": null,
+            "content": {
+              "pane": {
+                "gap": 8,
+                "border": {
+                  "width": 1,
+                  "color": "#725d4170"
+                },
+                "corners": {
+                  "radii": [
+                    3,
+                    3,
+                    3,
+                    3
+                  ],
+                  "outside": "chrome"
+                }
+              }
+            }
+          },
+          "panel": {
+            "background": "background",
+            "corners": {
+              "radii": [
+                3,
+                3,
+                3,
+                3
+              ],
+              "outside": "chrome"
+            },
+            "padding": 0
+          }
+        },
+        "12": {
+          "sheet": {
+            "background": {
+              "image": "mods/dark-fantasy/backgrounds/shadow-hall.jpg",
+              "fit": "cover"
+            },
+            "corners": null,
+            "gap": 12,
+            "divider": null
+          },
+          "main": {
+            "background": null,
+            "content": {
+              "pane": {
+                "gap": 12,
+                "border": {
+                  "width": 1,
+                  "color": "#725d4170"
+                },
+                "corners": {
+                  "radii": [
+                    3,
+                    3,
+                    3,
+                    3
+                  ],
+                  "outside": "chrome"
+                }
+              }
+            }
+          },
+          "panel": {
+            "background": "background",
+            "corners": {
+              "radii": [
+                3,
+                3,
+                3,
+                3
+              ],
+              "outside": "chrome"
+            },
+            "padding": 0
+          }
+        }
+      }
+    },
+    "sidebar_button": {
+      "kind": "choice",
+      "label": "Sidebar button",
+      "description": "What clicking the sidebar button does.",
+      "default": "rail",
+      "choices": [
+        {
+          "value": "rail",
+          "label": "Fold to rail"
+        },
+        {
+          "value": "hide",
+          "label": "Hide"
+        }
+      ]
+    },
+    "space_marks": {
+      "kind": "choice",
+      "label": "Space marks",
+      "description": "How spaces are marked in the sidebar.",
+      "default": "color",
+      "choices": [
+        {
+          "value": "color",
+          "label": "Color"
+        },
+        {
+          "value": "letter",
+          "label": "Letter"
+        }
+      ]
+    },
+    "helpers": {
+      "kind": "choice",
+      "label": "Helpers",
+      "description": "How an agent's helpers start in the agents list. Your own folds are kept.",
+      "default": "show",
+      "choices": [
+        {
+          "value": "show",
+          "label": "Show"
+        },
+        {
+          "value": "folded",
+          "label": "Folded"
+        }
+      ]
+    }
+  },
+  "type": "row",
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "children": [
+        {
+          "id": "sidebar-top",
+          "type": "block",
+          "content": {
+            "mod": "elf-side",
+            "props": {
+              "part": "top"
+            }
+          },
+          "size": {
+            "px": 46
+          },
+          "window_drag": true
+        },
+        {
+          "id": "sidebar-lists",
+          "type": "column",
+          "children": [
+            {
+              "id": "spaces",
+              "type": "block",
+              "content": {
+                "mod": "elf-side",
+                "props": {
+                  "part": "spaces"
+                }
+              },
+              "size": {
+                "weight": 1
+              },
+              "min": 90
+            },
+            {
+              "id": "agents",
+              "type": "block",
+              "content": {
+                "mod": "elf-side",
+                "props": {
+                  "part": "agents"
+                }
+              },
+              "size": {
+                "weight": 1
+              },
+              "min": 90
+            }
+          ],
+          "divider": {
+            "width": 1,
+            "color": "border",
+            "hover": "accent",
+            "active": "accent"
+          }
+        },
+        {
+          "id": "keep",
+          "type": "block",
+          "size": {
+            "px": 350
+          },
+          "content": {
+            "mod": "dark-fantasy"
+          }
+        },
+        {
+          "id": "sidebar-footer",
+          "type": "block",
+          "content": {
+            "mod": "elf-side",
+            "props": {
+              "part": "foot"
+            }
+          },
+          "size": {
+            "px": 32
+          }
+        }
+      ],
+      "size": {
+        "px": 268
+      },
+      "min": 44,
+      "max": 480,
+      "resizable": false,
+      "background": {
+        "image": "mods/dark-fantasy/backgrounds/shadow-ruins.jpg",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "work",
+      "type": "column",
+      "children": [
+        {
+          "id": "tabs",
+          "type": "block",
+          "content": {
+            "mod": "elf-tabs"
+          },
+          "size": {
+            "px": 46
+          },
+          "window_drag": true
+        },
+        {
+          "id": "work-body",
+          "type": "row",
+          "children": [
+            {
+              "id": "sheet-left-margin",
+              "type": "row",
+              "children": [],
+              "size": {
+                "px": 8
+              },
+              "hidden": true
+            },
+            {
+              "id": "sheet",
+              "type": "row",
+              "children": [
+                {
+                  "id": "main",
+                  "type": "block",
+                  "content": {
+                    "tab": "active",
+                    "pane": {
+                      "header": {
+                        "content": {
+                          "mod": "elf-pane"
+                        },
+                        "height": 32,
+                        "program_background": true
+                      },
+                      "background": "#00000000",
+                      "border": {
+                        "width": 1,
+                        "color": "background"
+                      },
+                      "focus": {
+                        "width": 2,
+                        "color": "#d6a251"
+                      },
+                      "focus_lone": false,
+                      "veil": 0.15000000596046448,
+                      "gap": 1,
+                      "lone": true
+                    }
+                  }
+                },
+                {
+                  "id": "panel",
+                  "type": "column",
+                  "children": [
+                    {
+                      "id": "panel-body",
+                      "type": "stack",
+                      "children": [
+                        {
+                          "id": "files",
+                          "type": "block",
+                          "content": {
+                            "mod": "elf-files",
+                            "props": {
+                              "bare": true
+                            }
+                          }
+                        },
+                        {
+                          "id": "changes",
+                          "type": "block",
+                          "content": {
+                            "mod": "elf-changes",
+                            "props": {
+                              "bare": true
+                            }
+                          }
+                        }
+                      ],
+                      "active": "files"
+                    }
+                  ],
+                  "size": {
+                    "px": 368
+                  },
+                  "min": 280,
+                  "max": 900,
+                  "hidden": true,
+                  "padding": [
+                    1,
+                    0
+                  ]
+                }
+              ],
+              "background": {
+                "image": "mods/dark-fantasy/backgrounds/shadow-hall.jpg",
+                "fit": "cover"
+              },
+              "corners": {
+                "radii": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
+                "outside": "chrome"
+              },
+              "divider": {
+                "width": 1,
+                "color": "border"
+              }
+            },
+            {
+              "id": "sheet-right-margin",
+              "type": "row",
+              "children": [],
+              "size": {
+                "px": 8
+              }
+            }
+          ],
+          "resizable": false
+        },
+        {
+          "id": "work-bottom",
+          "type": "row",
+          "children": [],
+          "size": {
+            "px": 8
+          }
+        }
+      ],
+      "resizable": false,
+      "background": {
+        "image": "mods/dark-fantasy/backgrounds/shadow-wall.jpg",
+        "fit": "cover"
+      }
+    }
+  ],
+  "background": "chrome",
+  "terminal_padding": [
+    6,
+    18
+  ],
+  "titlebar": "none",
+  "traffic_lights": [
+    12,
+    16
+  ],
+  "preview": "mods/dark-fantasy/scenes/shadow/painting.jpg",
+  "title": "The Shadow",
+  "terminal_menu": "elf-menu",
+  "terminal_opacity": 0,
+  "toast": "elf-toast",
+  "theme": "graphite",
+  "ui_font": "Texturina",
+  "colors": {
+    "background": "#15131c",
+    "foreground": "#e9e7f0",
+    "selection": "#4d4767",
+    "cursor": "#e8b260",
+    "ansi0": "#3a3745",
+    "ansi1": "#f9837f",
+    "ansi2": "#88c888",
+    "ansi3": "#e8c26c",
+    "ansi4": "#75b6f5",
+    "ansi5": "#dc9cd4",
+    "ansi6": "#6cd0d7",
+    "ansi7": "#cdcbd5",
+    "ansi8": "#a29eaf",
+    "ansi9": "#fea098",
+    "ansi10": "#9bdc9a",
+    "ansi11": "#f6d782",
+    "ansi12": "#97cbff",
+    "ansi13": "#efb4e7",
+    "ansi14": "#88e3ea",
+    "ansi15": "#f1f0f6",
+    "chrome": "#23202e",
+    "canvas": "#23202e",
+    "surface": "#2b2838",
+    "popover": "#1d1b27",
+    "raised": "#363245",
+    "hover": "#383447",
+    "selected": "#443f56",
+    "border": "#725d41",
+    "input": "#191722",
+    "muted": "#dbd8e5",
+    "dim": "#c8c4d3",
+    "accent": "#f0c280",
+    "accent_foreground": "#20180d",
+    "solid": "#dfae63",
+    "solid_foreground": "#1e160a",
+    "ring": "#d6a251",
+    "working": "#f7c46f",
+    "blocked": "#fe948e",
+    "done": "#7dd7c1",
+    "idle": "#9bce99",
+    "unknown": "#c8c4d3"
+  }
+}

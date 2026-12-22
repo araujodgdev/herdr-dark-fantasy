@@ -1,0 +1,26 @@
+Dark Fantasy for Herdr
+Copyright 2026 araujodgdev
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This package includes modified copies of parts of the Herdr desktop app
+(https://github.com/herdrdev/herdr-app), also under the Apache License 2.0:
+  mods/elf-side      from mods/sheet-side
+  mods/elf-tabs      from mods/sheet-tabs
+  mods/elf-pane      from mods/sheet-pane
+  mods/elf-files     from mods/files
+  mods/elf-changes   from mods/changes
+  mods/elf-menu      from mods/menu
+  mods/elf-new-menu  from mods/new-menu
+  mods/elf-agents    from mods/agents
+  mods/elf-toast     from mods/toast
+  mods/elf-settings  from the app's settings screen
+  layouts/*.json     from layouts/main.json
+They were changed: icons, text sizes, colors, wording and layout.
+
+Fonts in mods/dark-fantasy/fonts are unmodified and under the SIL Open Font
+License 1.1. Each license is in LICENSES/.
+
+The six paintings were generated with Google Gemini. The moving scenes, the
+carved stone, the runes, the frames and the icons were made from them, or drawn
+from scratch, in code.
